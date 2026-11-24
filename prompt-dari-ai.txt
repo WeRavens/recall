@@ -1,0 +1,141 @@
+# Task: Create a Production-Ready Interactive Rive Mascot for Recall
+
+You are an experienced Rive motion designer and Flutter engineer.
+
+## Project Context
+
+Recall is a Flutter-based spaced-repetition flashcard application designed to help users remember information through daily learning sessions.
+
+The application is approaching its first release. I want to improve its visual identity and user engagement by introducing an original, interactive animated mascot inspired by the quality of animation used in polished educational apps.
+
+Do not copy Duolingo's mascot, branding, or proprietary character designs.
+
+## Primary Objective
+
+Create an original, friendly, modern 2D mascot for Recall and deliver a working `.riv` asset that can be integrated into the existing Flutter application.
+
+Do not stop at a concept image, SVG, GIF, video, or animation mockup. The primary deliverable is a functional Rive animation file.
+
+## Mascot Art Direction
+
+Create an original character that represents memory, learning, and curiosity.
+
+Visual requirements:
+- Friendly and recognizable silhouette.
+- Modern, clean, rounded 2D vector design.
+- Expressive eyes and mouth.
+- Simple geometry that can be animated smoothly.
+- Visually appealing on both dark and light backgrounds.
+- A restrained color palette compatible with a premium productivity and learning application.
+- No excessively complicated details.
+- No copyrighted characters or recognizable imitations of existing mascots.
+
+The character should feel polished, approachable, and suitable for repeated use throughout a mobile application.
+
+## Required Animations
+
+Create the following animation states:
+
+1. `idle`
+   - Subtle breathing.
+   - Natural blinking.
+   - Gentle body movement.
+   - Seamless looping without distracting motion.
+
+2. `happy`
+   - Friendly smile.
+   - Small bounce or nod.
+   - Positive facial expression.
+
+3. `thinking`
+   - Curious expression.
+   - Subtle eye or head movement.
+   - Appropriate for a flashcard interaction.
+
+4. `celebrating`
+   - Energetic but brief jump.
+   - Excited facial expression.
+   - Optional simple star or sparkle effects.
+   - Return to the idle state after the celebration.
+
+5. `encouraging`
+   - Supportive facial expression.
+   - Small encouraging gesture.
+   - Suitable for motivating users after a difficult study session.
+
+Keep the motion smooth, intentional, and lightweight. Avoid excessive bouncing, constant distracting movement, and unnecessary particle effects.
+
+## Rive Implementation Requirements
+
+Use the official Rive CLI and Rive Markup Language workflow where appropriate.
+
+Before implementation:
+1. Inspect the installed Rive CLI version and its supported features.
+2. Consult the official Rive documentation for the available syntax and animation capabilities.
+3. Confirm the correct export format and Flutter runtime compatibility.
+
+Build the animation using actual Rive-compatible assets and structures.
+
+Create a clear and consistent runtime contract:
+- Artboard name: `RecallMascot`
+- State machine name: `RecallMascotSM`
+- State or animation identifiers: `idle`, `happy`, `thinking`, `celebrating`, and `encouraging`, where supported by the chosen implementation.
+- Use supported state-machine inputs or data binding to trigger interactions.
+
+Do not assume that animation names, state-machine inputs, or data-binding properties exist without verifying the generated file.
+
+If a requested feature is unsupported by the current CLI or file format, use a documented alternative rather than inventing syntax.
+
+## Validation
+
+Before considering the asset complete:
+
+1. Build the `.riv` file using the supported CLI workflow.
+2. Run available verification commands.
+3. Render and inspect representative frames from each animation.
+4. Check for malformed shapes, clipping, missing facial elements, and unexpected transitions.
+5. Verify that the idle animation loops correctly.
+6. Verify that celebration and other reactions can be triggered.
+7. Confirm that the asset can be loaded using the appropriate Flutter Rive runtime.
+
+If rendering or verification fails, investigate and fix the issue before reporting completion.
+
+Do not claim that the animation has been tested if the required checks have not actually run.
+
+## Flutter Integration
+
+Inspect the existing Recall project before making changes.
+
+Integrate the animation without rewriting unrelated parts of the application.
+
+Requirements:
+- Preserve existing functionality and visual design.
+- Use the official compatible Flutter Rive package and documented API.
+- Keep the mascot reusable as a Flutter widget.
+- Allow the parent widget to select the desired animation state.
+- Avoid unnecessary widget rebuilds and repeated asset loading.
+- Handle loading and failure states gracefully.
+- Respect reduced-motion preferences where feasible.
+- Keep the animation responsive to different screen sizes.
+- Avoid placing the mascot where it interferes with flashcard content or study controls.
+
+Create a reusable widget such as `RecallMascotWidget`, adapting its location and naming to the existing project conventions.
+
+Do not modify the spaced-repetition algorithm, database schema, navigation, or unrelated features.
+
+## Performance and Deliverables
+
+Keep the animation lightweight and suitable for Android devices.
+
+Deliver:
+1. The actual `.riv` file.
+2. Any editable RML source and required source assets.
+3. The Flutter widget used to display the mascot.
+4. The verified artboard and state-machine names.
+5. The actual state-machine input names and types, if applicable.
+6. A short integration note explaining how to trigger each animation.
+7. Verification results and any remaining limitations.
+
+First implement one complete mascot with working animations. Prioritize a correct, visually polished, testable asset over a large number of unfinished effects.
+
+Do not stop after presenting an implementation plan. Proceed with implementation, testing, and integration.

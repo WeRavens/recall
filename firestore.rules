@@ -1,0 +1,99 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedInVerified() {
+      return request.auth != null
+        && (
+          request.auth.token.firebase.sign_in_provider != 'password'
+          || request.auth.token.email_verified == true
+        );
+    }
+
+    function hasValidPurchaseToken() {
+      return request.resource.data.purchase_token_hash is string
+        && request.resource.data.purchase_token_hash.size() == 64
+        && request.resource.data.premium_expires_at is timestamp
+        && request.resource.data.premium_expires_at > request.time
+        && request.resource.data.premium_expires_at <= request.time + duration.value(375, 'd');
+    }
+
+    function isValidLicenseDoc(codeDoc, userId) {
+      return codeDoc.data.get('active', true) != false
+        && (
+          codeDoc.data.get('single_use', false) != true
+          || codeDoc.data.get('redeemed_by', null) == userId
+        );
+    }
+
+    function hasValidLicenseRedemption(userId) {
+      return request.resource.data.license_code is string
+        && request.resource.data.license_code.size() > 0
+        && exists(/databases/$(database)/documents/license_codes/$(request.resource.data.license_code))
+        && isValidLicenseDoc(
+          get(/databases/$(database)/documents/license_codes/$(request.resource.data.license_code)),
+          userId
+        );
+    }
+
+    // User profile & Pro subscription metadata:
+    // Users may read their own document and update non-privileged sync/profile fields,
+    // but cannot grant themselves `is_premium = true` without either a valid
+    // purchase_token_hash (recommended: verify via Cloud Function in production)
+    // or a verified, active license_code claimed by this user.
+    match /users/{userId} {
+      allow read: if isSignedInVerified() && request.auth.uid == userId;
+
+      allow create: if isSignedInVerified()
+        && request.auth.uid == userId
+        && (
+          request.resource.data.get('is_premium', false) == false
+          || (
+            request.resource.data.get('is_premium', false) == true
+            && (hasValidPurchaseToken() || hasValidLicenseRedemption(userId))
+          )
+        );
+
+      allow update: if isSignedInVerified()
+        && request.auth.uid == userId
+        && (
+          // Either Pro status is unchanged
+          request.resource.data.get('is_premium', false) == resource.data.get('is_premium', false)
+          // Or downgrading an expired Pro account back to Free
+          || request.resource.data.get('is_premium', false) == false
+          // Or activating Pro with a purchase token or verified license code
+          || (
+            request.resource.data.get('is_premium', false) == true
+            && (hasValidPurchaseToken() || hasValidLicenseRedemption(userId))
+          )
+        );
+
+      allow delete: if isSignedInVerified() && request.auth.uid == userId;
+
+      // Cloud Sync collections (decks, flashcards, tags, review_logs)
+      match /{subcollection}/{docId} {
+        allow read, write: if isSignedInVerified()
+          && request.auth.uid == userId
+          && exists(/databases/$(database)/documents/users/$(userId))
+          && get(/databases/$(database)/documents/users/$(userId)).data.get('is_premium', false) == true
+          && (
+            get(/databases/$(database)/documents/users/$(userId)).data.get('premium_expires_at', null) == null
+            || get(/databases/$(database)/documents/users/$(userId)).data.premium_expires_at > request.time
+          );
+      }
+    }
+
+    // License codes: clients may only read a specific code document they know by ID,
+    // never list all codes, and only mark a single-use code as redeemed by themselves.
+    match /license_codes/{code} {
+      allow get: if isSignedInVerified();
+      allow list: if false;
+      allow create, delete: if false;
+      allow update: if isSignedInVerified()
+        && resource.data.get('active', true) != false
+        && resource.data.get('single_use', false) == true
+        && resource.data.get('redeemed_by', null) == null
+        && request.resource.data.redeemed_by == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['redeemed_by', 'redeemed_at']);
+    }
+  }
+}

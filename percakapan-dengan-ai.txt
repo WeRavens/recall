@@ -1,0 +1,15 @@
+Halo bro! Di bagian Smart Generator (Ekstrak Flashcard), sistem ekstraksi regex yang sekarang hasilnya kacau banget (semua pertanyaan kepotong jadi 'Apa yang dimaksud denga' dan URL Wikipedia ikut masuk jadi jawaban).
+Gue mau ganti sistem ini 100% menggunakan AI Generate (LLM API) seperti Gemini Flash atau GPT-4o-mini. Tolong rombak kodenya dengan skenario berikut:
+Perubahan di Layar Input:
+Ubah banner atas: hapus teks format kaku ('X adalah Y'). Ganti jadi: 'Tempel catatan, artikel, atau materi apa pun. AI akan otomatis merangkum dan membuatkan flashcard terbaik untukmu.'
+Tetap sediakan pilihan Deck Tujuan dan tipe: [Definisi & Konsep] atau [Cloze / Rumpang].
+Tambahkan opsi pilihan jumlah kartu: [ Otomatis | 5 Kartu | 10 Kartu ].
+Integrasi Prompt ke AI (LLM Backend):
+Tolong buatkan fungsi API call yang mengirim teks materi dari user ke AI dengan System Prompt ketat seperti ini:
+'Kamu adalah asisten pembuat flashcard edukatif. Tugasmu adalah membaca materi yang diberikan user, lalu mengekstrak poin-poin paling penting menjadi pasangan Pertanyaan (Front) dan Jawaban (Back). Abaikan link URL, referensi, atau teks tidak penting. Pertanyaan harus jelas dan jawaban harus ringkas padat. WAJIB balas HANYA dalam format JSON array valid: [{"pertanyaan": "...", "jawaban": "..."}]. Tanpa teks pembuka atau markdown tambahan.'
+Loading State:
+Saat tombol 'Ekstrak Menjadi Flashcard' ditekan, tampilkan animasi loading (kalau bisa pakai asset animasi maskot kita yang state 'Thinking') dengan teks: 'AI sedang menganalisis materi...'
+Layar Hasil Ekstrak:
+Tampilkan hasil JSON dari AI ke list kartu seperti UI yang udah ada sekarang (bisa diceklis, diedit teksnya, atau dihapus).
+Di bagian bawah list, pastikan ada tombol aksi: 'Simpan ke Deck (X Kartu Terpilih)'.
+Tolong bantu rombak logic dan kodenya ya bro, biar hasilnya berkualitas dan beneran pintar. Makasih!

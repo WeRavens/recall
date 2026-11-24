@@ -1,0 +1,53 @@
+{
+  "app": "Recall: Smart Flashcards",
+  "listings": {
+    "en-US": {
+      "language": "English (United States)",
+      "app_name": "Recall: Smart Flashcards",
+      "short_description": "Learn faster with AI flashcards, FSRS spaced repetition, and smart review.",
+      "full_description": "Recall: Smart Flashcards helps you remember more and study efficiently using scientifically proven Spaced Repetition powered by FSRS and SM-2.\n\nDesigned for students, medical learners, language learners (JLPT, TOPIK, TOEFL/IELTS), and exam preparation.\n\nKEY FEATURES:\n• Smart FSRS & SM-2 Scheduling: Schedules reviews right before your memory starts to fade.\n• AI Smart Generator & Evaluator: Turn notes into flashcards automatically, evaluate typed answers, and get AI mnemonics.\n• Organized Decks & Sub-Decks: Structure your study materials with nested decks, tags, and .apkg / JSON import & export.\n• Statistics & Activity Heatmap: Track daily goals, retention rate, achievement badges, and study streaks with Streak Freeze protection.\n• Weekly League: Test your comprehension in weekly exams and stay motivated with friendly competition.\n• Offline-First Study: All decks and flashcards live securely on your device so you can study anytime without internet.\n\nRECALL PRO (OPTIONAL):\n• Large daily AI quota (50x/day) without rewarded ads\n• Personal Forgetting Curve Analysis & 30-day retention forecast\n• Automatic Unlimited Streak Freeze\n• Cloud Backup & multi-device synchronization\n\nBuild a consistent study habit and master any subject with Recall."
+    },
+    "id": {
+      "language": "Bahasa Indonesia",
+      "app_name": "Recall: Smart Flashcards",
+      "short_description": "Belajar lebih cepat dengan flashcard AI, FSRS & pengingat pintar.",
+      "full_description": "Recall: Smart Flashcards membantu Anda mengingat materi lebih lama dan belajar jauh lebih efisien dengan metode Spaced Repetition (pengulangan berjarak) berbasis algoritma FSRS dan SM-2.\n\nCocok untuk pelajar, mahasiswa, kedokteran, bahasa asing (JLPT, TOPIK, TOEFL/IELTS), maupun persiapan ujian profesional.\n\nFITUR UTAMA:\n• Penjadwalan Pintar FSRS & SM-2: Mengatur waktu ulasan optimal tepat sebelum memori mulai memudar.\n• Smart Generator & AI Evaluator: Buat kartu flashcard otomatis dari catatan materi, dapatkan evaluasi jawaban serta jembatan keledai (mnemonik) berbantuan AI.\n• Manajemen Deck & Sub-deck Rapi: Susun materi dengan folder/sub-deck bertingkat, tag, serta dukungan impor & ekspor file .apkg / JSON.\n• Statistik & Heatmap Belajar: Pantau konsistensi harian, tingkat retensi, lencana prestasi, dan streak belajar lengkap dengan Streak Freeze.\n• Liga Mingguan (Weekly League): Uji pemahaman lewat ujian mingguan dan berkompetisi secara sehat bersama pembelajar lain.\n• Belajar Kapan Saja (Offline-First): Semua deck dan kartu tersimpan aman di perangkat Anda, tetap lancar dibuka tanpa koneksi internet.\n\nRECALL PRO (OPSIONAL):\n• Kuota AI besar (50x/hari) bebas iklan berhadiah\n• Analisis Kurva Lupa Personal & proyeksi retensi 30 hari\n• Unlimited Streak Freeze otomatis\n• Cloud Backup & sinkronisasi multi-perangkat\n\nBangun kebiasaan belajar yang konsisten dan kuasai materi apa pun bersama Recall!"
+    },
+    "ja-JP": {
+      "language": "Japanese",
+      "app_name": "Recall: スマート単語帳",
+      "short_description": "AI生成とFSRS分散学習で効率よく記憶定着。試験・語学学習に最適な暗記アプリ。",
+      "full_description": "Recall: スマート単語帳は、科学的根拠に基づく分散学習（FSRS / SM-2）で記憶の定着を最大化するフラッシュカード学習アプリです。\n\n学生、資格・受験勉強、医学学習、語学学習（JLPT、TOEIC、TOEFLなど）に最適です。\n\n主な機能：\n• FSRS & SM-2 最適スケジューリング：忘れ始める直前のベストなタイミングで復習を出題。\n• AIカード生成＆スマート評価：ノートから自動でカードを作成し、記述回答のAI採点や語呂合わせ（暗記ヒント）も生成。\n• 整理しやすいデッキ＆サブデッキ：階層デッキ、タグ管理、.apkg / JSON のインポート・エクスポートに対応。\n• 学習統計＆ヒートマップ：毎日の目標達成率、定着率、バッジ、ストリーク（連続記録）とフリーズ機能を可視化。\n• 週間リーグ：週末の理解度テストで楽しくモチベーションを維持。\n• オフライン対応：すべてのデッキとカードは端末内に保存され、ネット環境なしでも学習できます。\n\nRECALL PRO（オプション）：\n• 広告なしの大容量AI枠（1日50回）\n• パーソナル忘却曲線分析＆30日間の定着率予測\n• 無制限ストリークフリーズ\n• クラウドバックアップ＆複数端末同期"
+    },
+    "ko-KR": {
+      "language": "Korean",
+      "app_name": "Recall: 스마트 플래시카드",
+      "short_description": "AI 카드 생성과 FSRS 간격 반복으로 더 빠르게 암기하고 오래 기억하세요.",
+      "full_description": "Recall: 스마트 플래시카드는 과학적인 간격 반복 알고리즘(FSRS 및 SM-2)으로 학습 효율을 높여주는 암기 카드 앱입니다.\n\n학생, 수험생, 의학 공부, 외국어 학습(JLPT, TOPIK, TOEFL/IELTS 등)에 최적화되어 있습니다.\n\n주요 기능:\n• FSRS & SM-2 맞춤 복습: 기억이 희미해지기 직전에 최적의 복습 시점을 자동으로 예약합니다.\n• AI 스마트 생성기 & 채점: 필기 노트로 카드를 자동 생성하고, AI 답변 평가와 암기 팁(니모닉)을 받아보세요.\n• 체계적인 덱 & 하위 덱: 계층형 폴더 구조, 태그 분류, .apkg / JSON 파일 가져오기 및 내보내기를 지원합니다.\n• 학습 통계 & 히트맵: 일일 목표, 기억 유지율, 성취 배지, 스트릭 프리즈로 꾸준한 학습을 이어가세요.\n• 주간 리그: 주말 시험으로 실력을 점검하고 다른 학습자와 함께 동기부여를 받으세요.\n• 오프라인 우선 학습: 모든 덱과 카드가 기기에 안전하게 저장되어 인터넷 없이도 학습할 수 있습니다.\n\nRECALL PRO (선택 사항):\n• 광고 없는 대용량 AI 할당량 (하루 50회)\n• 개인 망각 곡선 분석 및 30일 유지율 예측\n• 무제한 스트릭 프리즈\n• 클라우드 백업 및 다중 기기 동기화"
+    },
+    "ar": {
+      "language": "Arabic",
+      "app_name": "Recall: بطاقات استذكار ذكية",
+      "short_description": "تعلّم أسرع مع بطاقات الذكاء الاصطناعي والتكرار المتباعد FSRS.",
+      "full_description": "يساعدك تطبيق Recall على حفظ المعلومات لفترة أطول والتعلّم بكفاءة أكبر عبر نظام التكرار المتباعد المبني على خوارزميتي FSRS وSM-2.\n\nمثالي لطلاب المدارس والجامعات وطلاب الطب وتعلّم اللغات والتحضير للاختبارات.\n\nالمميزات الرئيسية:\n• جدولة ذكية FSRS وSM-2: تحديد موعد المراجعة المثالي قبل أن يبدأ النسيان.\n• منشئ البطاقات والمُقيّم بالذكاء الاصطناعي: حوّل ملاحظاتك إلى بطاقات تلقائياً واحصل على تقييم لإجاباتك وحيل للتذكر.\n• تنظيم المجموعات والمجموعات الفرعية: هيكلة المواد بالوسوم مع دعم استيراد وتصدير ملفات .apkg وJSON.\n• الإحصائيات وخريطة النشاط: متابعة الأهداف اليومية، ومعدل الاحتفاظ، والشارات، وحماية السلسلة (Streak Freeze).\n• الدوري الأسبوعي: اختبر فهمك في الاختبار الأسبوعي وحافظ على حماسك.\n• العمل دون إنترنت: تُحفظ بطاقاتك محلياً على جهازك للدراسة في أي وقت.\n\nRECALL PRO (اختياري):\n• حصة ذكاء اصطناعي كبيرة (50 مرة يومياً) دون إعلانات\n• تحليل منحنى النسيان الشخصي وتوقعات 30 يوماً\n• تجميد سلسلة غير محدود تلقائياً\n• نسخ احتياطي سحابي ومزامنة عبر الأجهزة"
+    },
+    "zh-CN": {
+      "language": "Chinese (Simplified)",
+      "app_name": "Recall: 智能记忆闪卡",
+      "short_description": "结合 AI 制卡与 FSRS 间隔重复算法，高效记忆并长期牢记知识。",
+      "full_description": "Recall: 智能记忆闪卡通过科学的间隔重复算法（FSRS 与 SM-2），帮助你更高效地学习并长久记住重要知识。\n\n适合学生、考研考证、医学学习以及外语备考（JLPT、TOPIK、托福/雅思等）。\n\n核心功能：\n• FSRS & SM-2 智能调度：在记忆即将衰退前精准安排复习时间。\n• AI 智能制卡与评估：粘贴学习笔记即可自动生成闪卡，支持 AI 答题评估与记忆口诀。\n• 清晰的卡组与子卡组管理：支持多级目录、标签分类以及 .apkg / JSON 导入导出。\n• 学习统计与热力图：追踪每日目标、记忆保持率、成就徽章以及连胜冻结保护。\n• 每周联赛：参与周末理解测验，在良性竞争中保持学习动力。\n• 离线优先体验：所有卡组和卡片均保存在本地设备，无网络也能随时学习。\n\nRECALL PRO（可选）：\n• 每日 50 次无广告超大 AI 配额\n• 个人遗忘曲线分析与 30 天保持率预测\n• 无限连胜冻结保护\n• 云端备份与多设备同步"
+    },
+    "es-ES": {
+      "language": "Spanish (Spain)",
+      "app_name": "Recall: Tarjetas con IA",
+      "short_description": "Aprende más rápido con tarjetas con IA y repetición espaciada FSRS.",
+      "full_description": "Recall: Tarjetas con IA te ayuda a recordar más durante más tiempo mediante repetición espaciada científica basada en FSRS y SM-2.\n\nIdeal para estudiantes, medicina, idiomas (JLPT, TOPIK, TOEFL/IELTS) y preparación de exámenes.\n\nFUNCIONES PRINCIPALES:\n• Programación inteligente FSRS y SM-2: Programa cada repaso justo antes de olvidar.\n• Generador y Evaluador con IA: Crea tarjetas desde tus apuntes, evalúa respuestas escritas y obtén trucos mnemotécnicos.\n• Mazos y submazos organizados: Estructura tus temas con etiquetas e importa o exporta archivos .apkg y JSON.\n• Estadísticas y mapa de calor: Sigue tus metas diarias, tasa de retención, insignias y racha con Streak Freeze.\n• Liga semanal: Pon a prueba tu comprensión en el examen semanal.\n• Estudio sin conexión: Tus mazos y tarjetas se guardan en tu dispositivo para estudiar en cualquier lugar.\n\nRECALL PRO (OPCIONAL):\n• Gran cuota diaria de IA (50x/día) sin anuncios\n• Análisis personal de curva de olvido y pronóstico a 30 días\n• Protector de racha ilimitado automático\n• Respaldo en la nube y sincronización entre dispositivos"
+    },
+    "de-DE": {
+      "language": "German",
+      "app_name": "Recall: KI-Lernkarten",
+      "short_description": "Schneller lernen mit KI-Lernkarten, FSRS-Algorithmus und smartem Review.",
+      "full_description": "Recall: KI-Lernkarten hilft dir, Wissen langfristig zu behalten und mit wissenschaftlichem Spaced Repetition (FSRS & SM-2) effizienter zu lernen.\n\nIdeal für Schule, Studium, Medizin, Sprachen (JLPT, TOPIK, TOEFL/IELTS) und Prüfungsvorbereitung.\n\nHAUPTFUNKTIONEN:\n• Intelligente FSRS- & SM-2-Planung: Plant Wiederholungen genau dann, bevor die Erinnerung nachlässt.\n• KI-Generator & KI-Auswertung: Erstelle Karten automatisch aus Notizen und erhalte Feedback sowie Eselsbrücken.\n• Strukturierte Stapel & Unterstapel: Ordne Themen mit Tags und nutze .apkg- sowie JSON-Import & -Export.\n• Statistiken & Aktivitäts-Heatmap: Verfolge Tagesziele, Behaltensrate, Abzeichen und Serien mit Frostschutz.\n• Wöchentliche Liga: Teste dein Verständnis im Wochen-Test und bleibe motiviert.\n• Offline nutzbar: Alle Stapel und Karten werden lokal auf deinem Gerät gespeichert.\n\nRECALL PRO (OPTIONAL):\n• Großes tägliches KI-Kontingent (50x/Tag) ohne Werbung\n• Persönliche Vergessenskurven-Analyse & 30-Tage-Prognose\n• Unbegrenzter automatischer Serienschutz\n• Cloud-Backup & Synchronisierung über alle Geräte"
+    }
+  }
+}
