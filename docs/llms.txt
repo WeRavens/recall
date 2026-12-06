@@ -1,0 +1,17 @@
+# Recall: Smart Flashcards
+
+> An offline-first Android flashcard and spaced repetition study app combining FSRS & SM-2 scheduling with AI flashcard generation, AI typed-answer evaluation, Anki (.apkg) import/export, and weekly leagues.
+
+- **Developer:** WeRavens
+- **Platform:** Android (Google Play)
+- **Package ID:** `com.recall.app.recall`
+- **Google Play Store:** https://play.google.com/store/apps/details?id=com.recall.app.recall
+- **Contact:** dev.weravens@gmail.com
+
+## Key Capabilities
+- **Spaced Repetition:** Supports both FSRS and SM-2 scheduling algorithms.
+- **AI Study Assistant:** AI Smart Generator (converts notes into flashcards), AI Answer Evaluator (grades typed answers), AI Mnemonics, and weekend League AI Exams.
+- **Import / Export:** Supports Anki `.apkg`, `.csv`, and native `.recall` files with nested sub-decks, tags, images, and audio.
+- **Study Modes:** 3D Flip Card with directional swipe gestures, Typing Mode with AI grading, Cram/Free Practice mode, whiteboard scratchpad, and TTS audio.
+- **Gamification & Analytics:** Daily goals, EXP, Streak Freeze protection, Activity Heatmap, Achievement Badges, Personal Forgetting Curve (Pro), and Weekly League.
+- **Languages:** English, Indonesian, Japanese, Korean, Arabic, Chinese (Simplified), Spanish, German.
