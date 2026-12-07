@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://weravens.github.io/recall/sitemap.xml
+Sitemap: https://recall-web-3ez.pages.dev/sitemap.xml
