@@ -1,17 +1,44 @@
-# recall
+<p align="center">
+  <img src="docs/assets/app_icon.png" alt="Recall: Smart Flashcards Icon" width="96" />
+</p>
 
-A new Flutter project.
+<h1 align="center">Recall: Smart Flashcards</h1>
 
-## Getting Started
+<p align="center">
+  <strong>Offline-first Android flashcard app combining FSRS &amp; SM-2 spaced repetition, AI flashcard generation, AI answer grading, and Anki (<code>.apkg</code>) import.</strong>
+</p>
 
-This project is a starting point for a Flutter application.
+<p align="center">
+  <a href="https://recall.weravens.com/">Website</a> •
+  <a href="https://play.google.com/store/apps/details?id=com.recall.app.recall">Google Play</a> •
+  <a href="https://recall.weravens.com/privacy.html">Privacy Policy</a>
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Preview
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<p align="center">
+  <img src="docs/assets/mascot.webp" alt="Recall Mascot" width="180" />
+</p>
+
+- **Official Website:** [https://recall.weravens.com/](https://recall.weravens.com/) *(Mirror: [recall-web-3ez.pages.dev](https://recall-web-3ez.pages.dev/))*
+- **Download on Android:** [Google Play Store](https://play.google.com/store/apps/details?id=com.recall.app.recall)
+
+## Key Features
+
+- **FSRS & SM-2 Spaced Repetition:** Modern memory scheduling tailored to your retention curve.
+- **AI Flashcard Generator:** Turn notes, topics, or text into structured study decks in seconds.
+- **AI Answer Grading:** Practice active recall by typing answers and getting instant AI feedback.
+- **Anki (`.apkg`) & CSV Import:** Bring your existing decks seamlessly.
+- **Offline-First & Fast:** Study anywhere without an internet connection.
+- **Weekly Leagues & Streaks:** Stay consistent with gamified progress tracking.
+
+## Tech Stack
+
+- **Mobile App:** Flutter & Dart
+- **Landing Page & Docs:** Static HTML/CSS/JS hosted on Cloudflare Pages (`docs/`)
+
+---
+
+Developed by **[WeRavens](https://weravens.com)**
