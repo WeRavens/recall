@@ -453,7 +453,7 @@ class DashboardScreen extends ConsumerWidget {
                             gradient: LinearGradient(
                               begin: Alignment.centerLeft,
                               end: Alignment.centerRight,
-                              stops: const [0, 0.62, 1],
+                              stops: const [0, 0.58, 1],
                               colors: isTwilight
                                   ? [
                                       const Color(
@@ -475,12 +475,12 @@ class DashboardScreen extends ConsumerWidget {
                                             Colors.transparent,
                                           ]
                                         : [
-                                            Colors.white.withValues(
-                                              alpha: 0.82,
-                                            ),
-                                            Colors.white.withValues(
-                                              alpha: 0.48,
-                                            ),
+                                            const Color(
+                                              0xFF0A3A6E,
+                                            ).withValues(alpha: 0.38),
+                                            const Color(
+                                              0xFF0A3A6E,
+                                            ).withValues(alpha: 0.14),
                                             Colors.transparent,
                                           ]),
                             ),
@@ -526,10 +526,22 @@ class DashboardScreen extends ConsumerWidget {
                                                       ? 15.5
                                                       : 18,
                                                   fontWeight: FontWeight.w900,
-                                                  color: isDark
-                                                      ? Colors.white
-                                                      : const Color(0xFF132A1E),
+                                                  color: Colors.white,
                                                   letterSpacing: -0.3,
+                                                  shadows: isDark
+                                                      ? null
+                                                      : const [
+                                                          Shadow(
+                                                            color: Color(
+                                                              0x6B062448,
+                                                            ),
+                                                            offset: Offset(
+                                                              0,
+                                                              1.5,
+                                                            ),
+                                                            blurRadius: 6,
+                                                          ),
+                                                        ],
                                                 ),
                                               ),
                                             ),
@@ -553,12 +565,21 @@ class DashboardScreen extends ConsumerWidget {
                                             height: 1.3,
                                             color: isDark
                                                 ? AppColors.darkTextSecondary
-                                                : (AppColors.activePalette ==
-                                                          'nature'
-                                                      ? const Color(0xFF527564)
-                                                      : AppColors
-                                                            .lightTextSecondary),
-                                            fontWeight: FontWeight.w500,
+                                                : Colors.white.withValues(
+                                                    alpha: 0.94,
+                                                  ),
+                                            fontWeight: isDark
+                                                ? FontWeight.w500
+                                                : FontWeight.w600,
+                                            shadows: isDark
+                                                ? null
+                                                : const [
+                                                    Shadow(
+                                                      color: Color(0x66062448),
+                                                      offset: Offset(0, 1),
+                                                      blurRadius: 5,
+                                                    ),
+                                                  ],
                                           ),
                                         ),
                                       ],

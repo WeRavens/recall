@@ -149,7 +149,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': 'Mudah',
     'study_tts_q': 'Dengarkan suara pertanyaan',
     'study_tts_a': 'Dengarkan suara jawaban',
-    'study_answer_key': 'KUNCI JAWABAN',
+    'study_answer_key': 'BELAKANG',
     'study_type_hint':
         'Ketik jawaban Anda di sini untuk uji akurasi pemahaman AI...',
 
@@ -548,7 +548,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': 'Easy',
     'study_tts_q': 'Listen to question',
     'study_tts_a': 'Listen to answer',
-    'study_answer_key': 'ANSWER KEY',
+    'study_answer_key': 'BACK',
     'study_type_hint': 'Type your answer here for AI accuracy check...',
 
     'dd_title': 'Deck Details',
@@ -917,7 +917,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': '簡単',
     'study_tts_q': '質問を音声で聞く',
     'study_tts_a': '答えを音声で聞く',
-    'study_answer_key': '解答',
+    'study_answer_key': '裏面',
     'study_type_hint': 'AI判定のためにここに答えを入力してください...',
 
     'dd_title': 'デッキ詳細',
@@ -1270,7 +1270,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': '쉬움',
     'study_tts_q': '질문 음성 듣기',
     'study_tts_a': '정답 음성 듣기',
-    'study_answer_key': '정답',
+    'study_answer_key': '뒷면',
     'study_type_hint': 'AI 정확도 평가를 위해 여기에 답을 입력하세요...',
 
     'dd_title': '덱 상세',
@@ -1623,7 +1623,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': 'سهل',
     'study_tts_q': 'الاستماع للسؤال',
     'study_tts_a': 'الاستماع للإجابة',
-    'study_answer_key': 'الإجابة النموذجية',
+    'study_answer_key': 'الخلف',
     'study_type_hint': 'اكتب إجابتك هنا لفحص الدقة بالذكاء الاصطناعي...',
 
     'dd_title': 'تفاصيل المجموعة',
@@ -1976,7 +1976,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': '简单',
     'study_tts_q': '朗读问题',
     'study_tts_a': '朗读答案',
-    'study_answer_key': '参考答案',
+    'study_answer_key': '背面',
     'study_type_hint': '在此输入你的答案以进行 AI 准确度评估...',
 
     'dd_title': '卡组详情',
@@ -2331,7 +2331,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': 'Fácil',
     'study_tts_q': 'Escuchar pregunta',
     'study_tts_a': 'Escuchar respuesta',
-    'study_answer_key': 'RESPUESTA CLAVE',
+    'study_answer_key': 'REVERSO',
     'study_type_hint': 'Escribe aquí tu respuesta para evaluarla con IA...',
 
     'dd_title': 'Detalles del Mazo',
@@ -2695,7 +2695,7 @@ const Map<String, Map<String, String>> _extraStrings = {
     'study_rate_easy': 'Leicht',
     'study_tts_q': 'Frage anhören',
     'study_tts_a': 'Antwort anhören',
-    'study_answer_key': 'LÖSUNG',
+    'study_answer_key': 'HINTEN',
     'study_type_hint': 'Antwort hier für die KI-Auswertung eingeben...',
 
     'dd_title': 'Stapeldetails',

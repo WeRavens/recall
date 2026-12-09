@@ -58,10 +58,18 @@ void main() {
 
       await tester.pumpAndSettle();
 
-      // Verify card question is shown
+      // Verify card front is shown and swipe hints are hidden before flipping
+      expect(find.text('FRONT'), findsOneWidget);
       expect(find.text('Apa fungsi mitokondria?'), findsOneWidget);
-      expect(find.text('Swipe Remembered'), findsOneWidget);
-      expect(find.text('Swipe Forgot'), findsOneWidget);
+      expect(find.text('Swipe Right: Remembered →'), findsNothing);
+      expect(find.text('← Swipe Left: Forgot'), findsNothing);
+
+      // Tap card to reveal back -> BACK badge and directional swipe hints appear
+      await tester.tap(find.byType(FlipCard3D));
+      await tester.pumpAndSettle();
+      expect(find.text('BACK'), findsOneWidget);
+      expect(find.text('Swipe Right: Remembered →'), findsOneWidget);
+      expect(find.text('← Swipe Left: Forgot'), findsOneWidget);
 
       // Perform swipe right gesture on the flashcard
       await tester.drag(find.byType(FlipCard3D), const Offset(200, 0));

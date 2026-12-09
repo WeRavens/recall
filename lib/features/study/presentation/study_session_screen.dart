@@ -847,10 +847,12 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
                       const SizedBox(width: 4),
                       Text(
                         '$_totalEarnedXP XP',
-                        style: const TextStyle(
+                        style: TextStyle(
                           fontSize: 12,
                           fontWeight: FontWeight.bold,
-                          color: AppColors.tactileYellow,
+                          color: isDark
+                              ? AppColors.tactileYellow
+                              : const Color(0xFFB45309),
                         ),
                       ),
                     ],
@@ -1272,8 +1274,8 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
                         ),
                 ),
 
-                // Gesture Hint Bar (when in Flip 3D mode)
-                if (!_isTypingMode) ...[
+                // Directional Swipe Hint Pills (only shown after answer is revealed in Flip 3D mode)
+                if (!_isTypingMode && _isAnswerRevealed) ...[
                   Padding(
                     padding: const EdgeInsets.only(top: 8, bottom: 4),
                     child: FittedBox(
@@ -1281,56 +1283,82 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(
-                            Icons.swipe_left_rounded,
-                            size: 14,
-                            color: AppColors.tactileRed.withValues(alpha: 0.8),
-                          ),
-                          const SizedBox(width: 4),
-                          Text(
-                            l10n.tr('st_swipe_again'),
-                            style: TextStyle(
-                              fontSize: 11,
-                              color: AppColors.darkTextMuted,
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 4,
+                            ),
+                            decoration: BoxDecoration(
+                              color: AppColors.tactileRed.withValues(
+                                alpha: isDark ? 0.16 : 0.10,
+                              ),
+                              borderRadius: BorderRadius.circular(999),
+                              border: Border.all(
+                                color: AppColors.tactileRed.withValues(
+                                  alpha: isDark ? 0.45 : 0.35,
+                                ),
+                              ),
+                            ),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Icon(
+                                  Icons.swipe_left_rounded,
+                                  size: 13.5,
+                                  color: AppColors.tactileRed,
+                                ),
+                                const SizedBox(width: 4),
+                                Text(
+                                  l10n.tr('st_swipe_again'),
+                                  style: TextStyle(
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w700,
+                                    color: isDark
+                                        ? const Color(0xFFFCA5A5)
+                                        : const Color(0xFFB91C1C),
+                                  ),
+                                ),
+                              ],
                             ),
                           ),
-                          const SizedBox(width: 12),
-                          Text(
-                            '•',
-                            style: TextStyle(
-                              color: AppColors.darkTextMuted,
-                              fontSize: 11,
+                          const SizedBox(width: 8),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 4,
                             ),
-                          ),
-                          const SizedBox(width: 12),
-                          Text(
-                            l10n.tr('study_tap_flip'),
-                            style: TextStyle(
-                              fontSize: 11,
-                              color: AppColors.darkTextMuted,
+                            decoration: BoxDecoration(
+                              color: AppColors.tactileGreen.withValues(
+                                alpha: isDark ? 0.16 : 0.10,
+                              ),
+                              borderRadius: BorderRadius.circular(999),
+                              border: Border.all(
+                                color: AppColors.tactileGreen.withValues(
+                                  alpha: isDark ? 0.45 : 0.35,
+                                ),
+                              ),
                             ),
-                          ),
-                          const SizedBox(width: 12),
-                          Text(
-                            '•',
-                            style: TextStyle(
-                              color: AppColors.darkTextMuted,
-                              fontSize: 11,
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  l10n.tr('st_swipe_good'),
+                                  style: TextStyle(
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w700,
+                                    color: isDark
+                                        ? const Color(0xFF86EFAC)
+                                        : const Color(0xFF15803D),
+                                  ),
+                                ),
+                                const SizedBox(width: 4),
+                                Icon(
+                                  Icons.swipe_right_rounded,
+                                  size: 13.5,
+                                  color: AppColors.tactileGreen,
+                                ),
+                              ],
                             ),
-                          ),
-                          const SizedBox(width: 12),
-                          Text(
-                            l10n.tr('st_swipe_good'),
-                            style: TextStyle(
-                              fontSize: 11,
-                              color: AppColors.darkTextMuted,
-                            ),
-                          ),
-                          const SizedBox(width: 4),
-                          Icon(
-                            Icons.swipe_right_rounded,
-                            size: 14,
-                            color: AppColors.tactileGreen.withValues(alpha: 0.8),
                           ),
                         ],
                       ),
@@ -1578,7 +1606,7 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
                         child: Row(
                           children: [
                             Icon(
-                              Icons.help_outline,
+                              Icons.flip_to_front_rounded,
                               size: 14,
                               color: AppColors.primary,
                             ),
@@ -1711,7 +1739,7 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
                     child: Row(
                       children: [
                         Icon(
-                          Icons.check_circle_outline,
+                          Icons.flip_to_back_rounded,
                           size: 14,
                           color: AppColors.accent,
                         ),
@@ -2045,7 +2073,11 @@ class _StudySessionScreenState extends ConsumerState<StudySessionScreen>
               child: Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Icon(Icons.help_outline, size: 14, color: AppColors.primary),
+                  Icon(
+                    Icons.flip_to_front_rounded,
+                    size: 14,
+                    color: AppColors.primary,
+                  ),
                   const SizedBox(width: 5),
                   Text(
                     l10n.tr('st_question_badge'),
